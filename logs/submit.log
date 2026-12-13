@@ -1,0 +1,420 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T06:34:35+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T06:34:35+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 002093 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/002093 --output ./derivatives bash './code/run.sh' '.' '002093' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002093/draft/dandiset.yaml?versionId=95WOF884Wi.wdFONVJjPlgEuN3aacSuf'"...
+2026-12-13T06:34:35+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 002093 from its S3 manifest ===
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210406-rat02/sub-210406-rat02_ses-210406-Control-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210324-rat01/sub-210324-rat01_ses-210324-KCl-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210324-rat01/sub-210324-rat01_ses-210324-KCl-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210324-rat01/sub-210324-rat01_ses-210324-Control-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210406-rat02/sub-210406-rat02_ses-210406-KCl-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210406-rat02/sub-210406-rat02_ses-210406-Control-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210406-rat02/sub-210406-rat02_ses-210406-KCl-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210406-rat02/sub-210406-rat02_ses-210406-KCl-5.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210409-rat25/sub-210409-rat25_ses-210409-ON-Stim-ACh-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210406-rat02/sub-210406-rat02_ses-210406-KCl-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210409-rat25/sub-210409-rat25_ses-210409-ON-Stim-ACh-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210414-rat03/sub-210414-rat03_ses-210414-KCl-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210414-rat03/sub-210414-rat03_ses-210414-Control-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210414-rat03/sub-210414-rat03_ses-210414-ON-Stim-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210414-rat03/sub-210414-rat03_ses-210414-KCl-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210414-rat03/sub-210414-rat03_ses-210414-ON-Stim-ACh-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210419-rat04/sub-210419-rat04_ses-210419-KCl-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210414-rat03/sub-210414-rat03_ses-210414-ON-Stim-ACh-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210419-rat04/sub-210419-rat04_ses-210419-ON-Stim-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210419-rat04/sub-210419-rat04_ses-210419-Control-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210422-rat26/sub-210422-rat26_ses-210422-ON-Stim-ACh-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210419-rat04/sub-210419-rat04_ses-210419-ON-Stim-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210422-rat09/sub-210422-rat09_ses-210422-KCl-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210514-rat10/sub-210514-rat10_ses-210514-NMDA-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210514-rat10/sub-210514-rat10_ses-210514-NMDA-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210422-rat26/sub-210422-rat26_ses-210422-ON-Stim-ACh-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210517-rat05/sub-210517-rat05_ses-210517-Control-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210422-rat09/sub-210422-rat09_ses-210422-KCl-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210517-rat11/sub-210517-rat11_ses-210517-NMDA-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210517-rat11/sub-210517-rat11_ses-210517-NMDA-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210517-rat11/sub-210517-rat11_ses-210517-ON-Stim-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210528-rat06/sub-210528-rat06_ses-210528-Control-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210528-rat06/sub-210528-rat06_ses-210528-Control-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210528-rat12/sub-210528-rat12_ses-210528-NMDA-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210614-rat07/sub-210614-rat07_ses-210614-Control-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210528-rat12/sub-210528-rat12_ses-210528-ON-Stim-ACh-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210528-rat12/sub-210528-rat12_ses-210528-NMDA-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210528-rat12/sub-210528-rat12_ses-210528-ON-Stim-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210614-rat13/sub-210614-rat13_ses-210614-ON-Stim-ACh-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210614-rat13/sub-210614-rat13_ses-210614-ON-Stim-ACh-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210614-rat13/sub-210614-rat13_ses-210614-NMDA-3.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-220420-rat22/sub-220420-rat22_ses-220420-ON-Stim-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-220420-rat22/sub-220420-rat22_ses-220420-ON-Stim-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-220420-rat22/sub-220420-rat22_ses-Ephys-VPC-220420-2-KCl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-220503-rat23/sub-220503-rat23_ses-220503-ON-Stim-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-210614-rat13/sub-210614-rat13_ses-210614-ON-Stim-2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-220504-rat24/sub-220504-rat24_ses-220504-ON-Stim-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-220504-rat24/sub-220504-rat24_ses-220504-ON-Stim-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-220511-rat27/sub-220511-rat27_ses-220511-ON-Stim-ACh-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-220504-rat24/sub-220504-rat24_ses-220504-ON-Stim-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-220518-rat29/sub-220518-rat29_ses-220518-ON-Stim-ACh-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-220519-rat30/sub-220519-rat30_ses-220519-ON-Stim-ACh-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-220504-rat24/sub-220504-rat24_ses-220504-ON-Stim-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-220519-rat30/sub-220519-rat30_ses-220519-ON-Stim-ACh-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-240319-rat47/sub-240319-rat47_ses-Ephys-VPC-240319-1-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-220512-rat28/sub-220512-rat28_ses-220512-ON-Stim-ACh-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-220519-rat30/sub-220519-rat30_ses-220519-ON-Stim-ACh-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-220518-rat29/sub-220518-rat29_ses-220518-ON-Stim-ACh-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-240409-rat49/sub-240409-rat49_ses-Ephys-VPC-240409-2-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-240410-rat50/sub-240410-rat50_ses-Ephys-VPC-240410-1-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-240320-rat48/sub-240320-rat48_ses-Ephys-VPC-240320-1-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-240410-rat50/sub-240410-rat50_ses-Ephys-VPC-240410-4-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-240528-rat52/sub-240528-rat52_ses-Ephys-VPC-240528-1-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-240410-rat50/sub-240410-rat50_ses-Ephys-VPC-240410-3-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-240513-rat14/sub-240513-rat14_ses-240513-NMDA-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-240527-rat51/sub-240527-rat51_ses-Ephys-VPC-240527-1-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-240514-rat15/sub-240514-rat15_ses-240514-NMDA-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-240528-rat52/sub-240528-rat52_ses-Ephys-VPC-240528-2-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-240529-rat53/sub-240529-rat53_ses-Ephys-VPC-240529-1-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-240529-rat53/sub-240529-rat53_ses-Ephys-VPC-240529-2-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-240723-rat08/sub-240723-rat08_ses-240723-Control-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-240603-rat40/sub-240603-rat40_ses-Ephys-spiking-VPC-240603-3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-240723-rat08/sub-240723-rat08_ses-240723-NMDA-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-241118-rat41/sub-241118-rat41_ses-Ephys-spiking-VPC-241118-1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-240918-rat54/sub-240918-rat54_ses-Ephys-VPC-240918-1-KCl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-240919-rat55/sub-240919-rat55_ses-Ephys-VPC-240919-1-KCl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-240723-rat08/sub-240723-rat08_ses-240723-NMDA-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-241129-rat56/sub-241129-rat56_ses-Ephys-VPC-241129-2-KCl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-241202-rat57/sub-241202-rat57_ses-Ephys-VPC-241202-1-KCl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-241202-rat57/sub-241202-rat57_ses-Ephys-VPC-241202-2-KCl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-241202-rat57/sub-241202-rat57_ses-Ephys-VPC-241202-3-KCl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-250207-rat42/sub-250207-rat42_ses-Ephys-spiking-VPC-250207-1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-250317-rat43/sub-250317-rat43_ses-Ephys-spiking-VPC-250317-3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-250429-rat44/sub-250429-rat44_ses-Ephys-spiking-VPC-250429-1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-250917-rat45/sub-250917-rat45_ses-Ephys-spiking-VPC-250917-2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251030-rat58/sub-251030-rat58_ses-Ephys-VPC-251030-2-TTX-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251030-rat58/sub-251030-rat58_ses-Ephys-VPC-251030-1-TTX-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251103-rat16/sub-251103-rat16_ses-251103-TTX-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251103-rat16/sub-251103-rat16_ses-Ephys-VPC-251103-1-TTX-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251103-rat16/sub-251103-rat16_ses-Ephys-VPC-251103-2-3-TTX-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251103-rat16/sub-251103-rat16_ses-251103-TTX-NMDA-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251104-rat17/sub-251104-rat17_ses-251104-TTX-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251119-rat18/sub-251119-rat18_ses-251119-ACh-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251119-rat18/sub-251119-rat18_ses-251119-TTX-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251119-rat18/sub-251119-rat18_ses-251119-ACh-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251104-rat17/sub-251104-rat17_ses-251104-TTX-NMDA-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251119-rat18/sub-251119-rat18_ses-Ephys-MC-251119-1-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251119-rat18/sub-251119-rat18_ses-251119-TTX-NMDA-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251119-rat18/sub-251119-rat18_ses-Ephys-MC-251119-2-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251120-rat39/sub-251120-rat39_ses-251120-ACh-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251120-rat39/sub-251120-rat39_ses-251120-ACh-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251104-rat18/sub-251104-rat18_ses-251104-TTX-NMDA-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251103-rat16/sub-251103-rat16_ses-251103-TTX-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251119-rat18/sub-251119-rat18_ses-251119-TTX-NMDA-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251120-rat39/sub-251120-rat39_ses-251120-ACh-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251120-rat39/sub-251120-rat39_ses-Ephys-MC-251120-1-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251120-rat39/sub-251120-rat39_ses-Ephys-MC-251120-2-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251120-rat39/sub-251120-rat39_ses-Ephys-MC-251120-4-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251120-rat39/sub-251120-rat39_ses-251120-TTX-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251120-rat39/sub-251120-rat39_ses-251120-ACh-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251124-rat34/sub-251124-rat34_ses-Ephys-GC-251124-1-KCl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251124-rat34/sub-251124-rat34_ses-Ephys-GC-251124-3-KCl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251124-rat34/sub-251124-rat34_ses-Ephys-GC-251124-4-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251125-rat37/sub-251125-rat37_ses-Ephys-MC-251125-1-KCl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251124-rat34/sub-251124-rat34_ses-Ephys-GC-251124-5-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251201-rat35/sub-251201-rat35_ses-Ephys-GC-251201-1-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251201-rat35/sub-251201-rat35_ses-Ephys-GC-251201-3-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251201-rat35/sub-251201-rat35_ses-Ephys-GC-251201-4-KCl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251202-rat36/sub-251202-rat36_ses-Ephys-MC-251202-1-KCl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251202-rat36/sub-251202-rat36_ses-Ephys-MC-251202-2-KCl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251201-rat35/sub-251201-rat35_ses-Ephys-GC-251201-5-KCl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251202-rat59/sub-251202-rat59_ses-Ephys-GC-251202-1-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251202-rat59/sub-251202-rat59_ses-Ephys-GC-251202-2-KCl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251202-rat59/sub-251202-rat59_ses-Ephys-GC-251202-3-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251202-rat59/sub-251202-rat59_ses-Ephys-GC-251202-5-NMDA_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251202-rat59/sub-251202-rat59_ses-Ephys-GC-251202-4-KCl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251202-rat59/sub-251202-rat59_ses-Ephys-GC-251202-6-KCl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251203-rat38/sub-251203-rat38_ses-Ephys-MC-251203-1-KCl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251208-rat19/sub-251208-rat19_ses-251208-TTX-NMDA-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251208-rat19/sub-251208-rat19_ses-Ephys-MC-251208-1-KCl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260119-rat46/sub-260119-rat46_ses-Ephys-spiking-VPC-260119-1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251208-rat19/sub-251208-rat19_ses-251208-TTX-NMDA-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251208-rat19/sub-251208-rat19_ses-251208-TTX-NMDA-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251208-rat19/sub-251208-rat19_ses-251208-TTX-NMDA-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-251208-rat19/sub-251208-rat19_ses-251208-TTX-NMDA-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260317-rat31/sub-260317-rat31_ses-260317-DAPI-count-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260317-rat31/sub-260317-rat31_ses-260317-DAPI-count-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260825-rat20/sub-260825-rat20_ses-260825-ACh-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260317-rat31/sub-260317-rat31_ses-260317-DAPI-count-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260825-rat20/sub-260825-rat20_ses-260825-ACh-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260825-rat20/sub-260825-rat20_ses-260825-ACh-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260825-rat20/sub-260825-rat20_ses-260825-TTX-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260508-rat32/sub-260508-rat32_ses-260508-DAPI-count-1-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260825-rat20/sub-260825-rat20_ses-260825-TTX-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260825-rat20/sub-260825-rat20_ses-260825-ACh-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260825-rat20/sub-260825-rat20_ses-260825-TTX-7_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260826-rat21/sub-260826-rat21_ses-260826-ACh-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260825-rat20/sub-260825-rat20_ses-260825-TTX-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260508-rat32/sub-260508-rat32_ses-260508-DAPI-count-1-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260826-rat21/sub-260826-rat21_ses-260826-ACh-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260826-rat21/sub-260826-rat21_ses-260826-ACh-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260826-rat21/sub-260826-rat21_ses-260826-TTX-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260826-rat21/sub-260826-rat21_ses-260826-ACh-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260826-rat21/sub-260826-rat21_ses-260826-TTX-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260826-rat21/sub-260826-rat21_ses-260826-TTX-7_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260826-rat21/sub-260826-rat21_ses-260826-TTX-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002093/sub-260508-rat33/sub-260508-rat33_ses-260508-DAPI-count-2-1_ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 157)
+Registered 157 of 157 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 002093 (--missing-file-content=stream, -J 8) ===
+2026-12-13 06:34:42,873 [    INFO] Validating 157 files
+2026-12-13 06:34:52,436 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:34:54,107 [    INFO] [1/157] sub-240528-rat52/sub-240528-rat52_ses-Ephys-VPC-240528-1-NMDA_icephys.nwb: OK
+2026-12-13 06:34:55,311 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:34:57,363 [    INFO] [2/157] sub-210422-rat09/sub-210422-rat09_ses-210422-KCl-2.nwb: OK
+2026-12-13 06:34:57,993 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:35:02,402 [    INFO] [3/157] sub-210422-rat09/sub-210422-rat09_ses-210422-KCl-1.nwb: OK
+2026-12-13 06:35:02,727 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:35:03,052 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:35:03,825 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:35:09,032 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:35:09,068 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:35:11,223 [    INFO] [4/157] sub-260826-rat21/sub-260826-rat21_ses-260826-ACh-2_ophys.nwb: OK
+2026-12-13 06:35:14,026 [    INFO] [5/157] sub-240528-rat52/sub-240528-rat52_ses-Ephys-VPC-240528-2-NMDA_icephys.nwb: OK
+2026-12-13 06:35:14,783 [    INFO] [6/157] sub-260826-rat21/sub-260826-rat21_ses-260826-ACh-4_ophys.nwb: OK
+2026-12-13 06:35:25,151 [    INFO] [7/157] sub-260826-rat21/sub-260826-rat21_ses-260826-TTX-8_ophys.nwb: OK
+2026-12-13 06:35:25,300 [    INFO] [8/157] sub-260826-rat21/sub-260826-rat21_ses-260826-TTX-7_ophys.nwb: OK
+2026-12-13 06:35:26,842 [    INFO] [9/157] sub-240319-rat47/sub-240319-rat47_ses-Ephys-VPC-240319-1-NMDA_icephys.nwb: OK
+2026-12-13 06:35:29,232 [    INFO] [10/157] sub-260826-rat21/sub-260826-rat21_ses-260826-ACh-3_ophys.nwb: OK
+2026-12-13 06:35:36,432 [    INFO] [11/157] sub-220519-rat30/sub-220519-rat30_ses-220519-ON-Stim-ACh-1_ophys.nwb: OK
+2026-12-13 06:35:37,670 [    INFO] [12/157] sub-260826-rat21/sub-260826-rat21_ses-260826-TTX-6_ophys.nwb: OK
+2026-12-13 06:35:40,208 [    INFO] [13/157] sub-220519-rat30/sub-220519-rat30_ses-220519-ON-Stim-ACh-2_ophys.nwb: OK
+2026-12-13 06:35:41,569 [    INFO] [14/157] sub-210528-rat12/sub-210528-rat12_ses-210528-ON-Stim-ACh-2.nwb: OK
+2026-12-13 06:35:41,775 [    INFO] [15/157] sub-260508-rat32/sub-260508-rat32_ses-260508-DAPI-count-1-6_ophys.nwb: OK
+2026-12-13 06:35:42,534 [    INFO] [16/157] sub-260826-rat21/sub-260826-rat21_ses-260826-TTX-5_ophys.nwb: OK
+2026-12-13 06:35:43,100 [    INFO] [17/157] sub-260508-rat32/sub-260508-rat32_ses-260508-DAPI-count-1-8_ophys.nwb: OK
+2026-12-13 06:35:44,486 [    INFO] [18/157] sub-260826-rat21/sub-260826-rat21_ses-260826-ACh-1_ophys.nwb: OK
+2026-12-13 06:35:46,410 [    INFO] [19/157] sub-220519-rat30/sub-220519-rat30_ses-220519-ON-Stim-ACh-3_ophys.nwb: OK
+2026-12-13 06:35:50,429 [    INFO] [20/157] sub-210528-rat12/sub-210528-rat12_ses-210528-NMDA-2.nwb: OK
+2026-12-13 06:35:50,693 [    INFO] [21/157] sub-250429-rat44/sub-250429-rat44_ses-Ephys-spiking-VPC-250429-1_icephys.nwb: OK
+2026-12-13 06:35:53,006 [    INFO] [22/157] sub-210528-rat12/sub-210528-rat12_ses-210528-ON-Stim-2.nwb: OK
+2026-12-13 06:35:53,540 [    INFO] [23/157] sub-210419-rat04/sub-210419-rat04_ses-210419-ON-Stim-1.nwb: OK
+2026-12-13 06:35:54,017 [    INFO] [24/157] sub-210528-rat12/sub-210528-rat12_ses-210528-NMDA-1.nwb: OK
+2026-12-13 06:35:54,974 [    INFO] [25/157] sub-210419-rat04/sub-210419-rat04_ses-210419-KCl-1.nwb: OK
+2026-12-13 06:35:55,147 [    INFO] [26/157] sub-251104-rat17/sub-251104-rat17_ses-251104-TTX-4_ophys.nwb: OK
+2026-12-13 06:35:55,368 [    INFO] [27/157] sub-210419-rat04/sub-210419-rat04_ses-210419-ON-Stim-2.nwb: OK
+2026-12-13 06:35:59,101 [    INFO] [28/157] sub-210419-rat04/sub-210419-rat04_ses-210419-Control-1.nwb: OK
+2026-12-13 06:36:06,564 [    INFO] [29/157] sub-251104-rat17/sub-251104-rat17_ses-251104-TTX-NMDA-1_ophys.nwb: OK
+2026-12-13 06:36:13,337 [    INFO] [30/157] sub-241118-rat41/sub-241118-rat41_ses-Ephys-spiking-VPC-241118-1_icephys.nwb: OK
+2026-12-13 06:36:20,587 [    INFO] [31/157] sub-220518-rat29/sub-220518-rat29_ses-220518-ON-Stim-ACh-1_ophys.nwb: OK
+2026-12-13 06:36:26,955 [    INFO] [32/157] sub-240919-rat55/sub-240919-rat55_ses-Ephys-VPC-240919-1-KCl_icephys.nwb: OK
+2026-12-13 06:36:30,261 [    INFO] [33/157] sub-251201-rat35/sub-251201-rat35_ses-Ephys-GC-251201-1-NMDA_icephys.nwb: OK
+2026-12-13 06:36:32,501 [    INFO] [34/157] sub-251201-rat35/sub-251201-rat35_ses-Ephys-GC-251201-3-NMDA_icephys.nwb: OK
+2026-12-13 06:36:32,858 [    INFO] [35/157] sub-251201-rat35/sub-251201-rat35_ses-Ephys-GC-251201-4-KCl_icephys.nwb: OK
+2026-12-13 06:36:34,178 [    INFO] [36/157] sub-220518-rat29/sub-220518-rat29_ses-220518-ON-Stim-ACh-3_ophys.nwb: OK
+2026-12-13 06:36:34,467 [    INFO] [37/157] sub-251201-rat35/sub-251201-rat35_ses-Ephys-GC-251201-5-KCl_icephys.nwb: OK
+2026-12-13 06:36:37,460 [    INFO] [38/157] sub-220420-rat22/sub-220420-rat22_ses-220420-ON-Stim-6_ophys.nwb: OK
+2026-12-13 06:36:38,769 [    INFO] [39/157] sub-210514-rat10/sub-210514-rat10_ses-210514-NMDA-1.nwb: OK
+2026-12-13 06:36:40,647 [    INFO] [40/157] sub-210514-rat10/sub-210514-rat10_ses-210514-NMDA-2.nwb: OK
+2026-12-13 06:36:41,932 [    INFO] [41/157] sub-210517-rat05/sub-210517-rat05_ses-210517-Control-1.nwb: OK
+2026-12-13 06:36:43,787 [    INFO] [42/157] sub-210517-rat11/sub-210517-rat11_ses-210517-ON-Stim-2.nwb: OK
+2026-12-13 06:36:47,067 [    INFO] [43/157] sub-220420-rat22/sub-220420-rat22_ses-Ephys-VPC-220420-2-KCl_icephys.nwb: OK
+2026-12-13 06:36:48,546 [    INFO] [44/157] sub-220420-rat22/sub-220420-rat22_ses-220420-ON-Stim-4_ophys.nwb: OK
+2026-12-13 06:36:48,620 [    INFO] [45/157] sub-210517-rat11/sub-210517-rat11_ses-210517-NMDA-1.nwb: OK
+2026-12-13 06:36:51,977 [    INFO] [46/157] sub-260317-rat31/sub-260317-rat31_ses-260317-DAPI-count-2_ophys.nwb: OK
+2026-12-13 06:36:53,916 [    INFO] [47/157] sub-251104-rat18/sub-251104-rat18_ses-251104-TTX-NMDA-2_ophys.nwb: OK
+2026-12-13 06:36:54,554 [    INFO] [48/157] sub-260317-rat31/sub-260317-rat31_ses-260317-DAPI-count-1_ophys.nwb: OK
+2026-12-13 06:36:54,614 [    INFO] [49/157] sub-260317-rat31/sub-260317-rat31_ses-260317-DAPI-count-3_ophys.nwb: OK
+2026-12-13 06:36:55,093 [    INFO] [50/157] sub-210517-rat11/sub-210517-rat11_ses-210517-NMDA-2.nwb: OK
+2026-12-13 06:37:00,290 [    INFO] [51/157] sub-250317-rat43/sub-250317-rat43_ses-Ephys-spiking-VPC-250317-3_icephys.nwb: OK
+2026-12-13 06:37:00,959 [    INFO] [52/157] sub-210324-rat01/sub-210324-rat01_ses-210324-KCl-2.nwb: OK
+2026-12-13 06:37:01,455 [    INFO] [53/157] sub-210324-rat01/sub-210324-rat01_ses-210324-Control-1.nwb: OK
+2026-12-13 06:37:01,941 [    INFO] [54/157] sub-210324-rat01/sub-210324-rat01_ses-210324-KCl-1.nwb: OK
+2026-12-13 06:37:07,400 [    INFO] [55/157] sub-241202-rat57/sub-241202-rat57_ses-Ephys-VPC-241202-2-KCl_icephys.nwb: OK
+2026-12-13 06:37:10,555 [    INFO] [56/157] sub-210528-rat06/sub-210528-rat06_ses-210528-Control-1.nwb: OK
+2026-12-13 06:37:12,057 [    INFO] [57/157] sub-241202-rat57/sub-241202-rat57_ses-Ephys-VPC-241202-3-KCl_icephys.nwb: OK
+2026-12-13 06:37:12,272 [    INFO] [58/157] sub-241202-rat57/sub-241202-rat57_ses-Ephys-VPC-241202-1-KCl_icephys.nwb: OK
+2026-12-13 06:37:17,307 [    INFO] [59/157] sub-210528-rat06/sub-210528-rat06_ses-210528-Control-2.nwb: OK
+2026-12-13 06:37:17,555 [    INFO] [60/157] sub-240409-rat49/sub-240409-rat49_ses-Ephys-VPC-240409-2-NMDA_icephys.nwb: OK
+2026-12-13 06:37:27,083 [    INFO] [61/157] sub-240723-rat08/sub-240723-rat08_ses-240723-NMDA-1_ophys.nwb: OK
+2026-12-13 06:37:27,633 [    INFO] [62/157] sub-240723-rat08/sub-240723-rat08_ses-240723-NMDA-4_ophys.nwb: OK
+2026-12-13 06:37:29,751 [    INFO] [63/157] sub-240723-rat08/sub-240723-rat08_ses-240723-Control-2_ophys.nwb: OK
+2026-12-13 06:37:30,322 [    INFO] [64/157] sub-250917-rat45/sub-250917-rat45_ses-Ephys-spiking-VPC-250917-2_icephys.nwb: OK
+2026-12-13 06:37:42,628 [    INFO] [65/157] sub-240410-rat50/sub-240410-rat50_ses-Ephys-VPC-240410-3-NMDA_icephys.nwb: OK
+2026-12-13 06:37:49,824 [    INFO] [66/157] sub-240410-rat50/sub-240410-rat50_ses-Ephys-VPC-240410-1-NMDA_icephys.nwb: OK
+2026-12-13 06:37:52,286 [    INFO] [67/157] sub-240603-rat40/sub-240603-rat40_ses-Ephys-spiking-VPC-240603-3_icephys.nwb: OK
+2026-12-13 06:38:02,202 [    INFO] [68/157] sub-240410-rat50/sub-240410-rat50_ses-Ephys-VPC-240410-4-NMDA_icephys.nwb: OK
+2026-12-13 06:38:26,488 [    INFO] [69/157] sub-240320-rat48/sub-240320-rat48_ses-Ephys-VPC-240320-1-NMDA_icephys.nwb: OK
+2026-12-13 06:38:34,550 [    INFO] [70/157] sub-210414-rat03/sub-210414-rat03_ses-210414-ON-Stim-ACh-1.nwb: OK
+2026-12-13 06:38:36,618 [    INFO] [71/157] sub-251119-rat18/sub-251119-rat18_ses-251119-ACh-3_ophys.nwb: OK
+2026-12-13 06:38:39,586 [    INFO] [72/157] sub-210414-rat03/sub-210414-rat03_ses-210414-KCl-3.nwb: OK
+2026-12-13 06:38:42,309 [    INFO] [73/157] sub-251119-rat18/sub-251119-rat18_ses-251119-ACh-1_ophys.nwb: OK
+2026-12-13 06:38:42,704 [    INFO] [74/157] sub-251119-rat18/sub-251119-rat18_ses-251119-TTX-NMDA-5_ophys.nwb: OK
+2026-12-13 06:38:44,291 [    INFO] [75/157] sub-251119-rat18/sub-251119-rat18_ses-251119-TTX-NMDA-6_ophys.nwb: OK
+2026-12-13 06:38:45,080 [    INFO] [76/157] sub-251119-rat18/sub-251119-rat18_ses-Ephys-MC-251119-1-NMDA_icephys.nwb: OK
+2026-12-13 06:38:46,514 [    INFO] [77/157] sub-251119-rat18/sub-251119-rat18_ses-251119-TTX-4_ophys.nwb: OK
+2026-12-13 06:38:49,512 [    INFO] [78/157] sub-251119-rat18/sub-251119-rat18_ses-Ephys-MC-251119-2-NMDA_icephys.nwb: OK
+2026-12-13 06:38:50,963 [    INFO] [79/157] sub-210414-rat03/sub-210414-rat03_ses-210414-ON-Stim-1.nwb: OK
+2026-12-13 06:38:56,123 [    INFO] [80/157] sub-210614-rat07/sub-210614-rat07_ses-210614-Control-1.nwb: OK
+2026-12-13 06:38:56,449 [    INFO] [81/157] sub-210414-rat03/sub-210414-rat03_ses-210414-Control-2.nwb: OK
+2026-12-13 06:38:57,657 [    INFO] [82/157] sub-210414-rat03/sub-210414-rat03_ses-210414-ON-Stim-ACh-2.nwb: OK
+2026-12-13 06:38:59,646 [    INFO] [83/157] sub-240514-rat15/sub-240514-rat15_ses-240514-NMDA-1_ophys.nwb: OK
+2026-12-13 06:39:00,450 [    INFO] [84/157] sub-220503-rat23/sub-220503-rat23_ses-220503-ON-Stim-3_ophys.nwb: OK
+2026-12-13 06:39:00,553 [    INFO] [85/157] sub-210414-rat03/sub-210414-rat03_ses-210414-KCl-2.nwb: OK
+2026-12-13 06:39:02,267 [    INFO] [86/157] sub-251030-rat58/sub-251030-rat58_ses-Ephys-VPC-251030-2-TTX-NMDA_icephys.nwb: OK
+2026-12-13 06:39:08,032 [    INFO] [87/157] sub-251103-rat16/sub-251103-rat16_ses-251103-TTX-5_ophys.nwb: OK
+2026-12-13 06:39:11,516 [    INFO] [88/157] sub-251030-rat58/sub-251030-rat58_ses-Ephys-VPC-251030-1-TTX-NMDA_icephys.nwb: OK
+2026-12-13 06:39:15,605 [    INFO] [89/157] sub-251103-rat16/sub-251103-rat16_ses-251103-TTX-NMDA-1_ophys.nwb: OK
+2026-12-13 06:39:18,434 [    INFO] [90/157] sub-251103-rat16/sub-251103-rat16_ses-Ephys-VPC-251103-1-TTX-NMDA_icephys.nwb: OK
+2026-12-13 06:39:22,999 [    INFO] [91/157] sub-220511-rat27/sub-220511-rat27_ses-220511-ON-Stim-ACh-3_ophys.nwb: OK
+2026-12-13 06:39:23,303 [    INFO] [92/157] sub-251103-rat16/sub-251103-rat16_ses-251103-TTX-6_ophys.nwb: OK
+2026-12-13 06:39:33,401 [    INFO] [93/157] sub-251103-rat16/sub-251103-rat16_ses-Ephys-VPC-251103-2-3-TTX-NMDA_icephys.nwb: OK
+2026-12-13 06:39:42,105 [    INFO] [94/157] sub-251124-rat34/sub-251124-rat34_ses-Ephys-GC-251124-5-NMDA_icephys.nwb: OK
+2026-12-13 06:39:43,137 [    INFO] [95/157] sub-251203-rat38/sub-251203-rat38_ses-Ephys-MC-251203-1-KCl_icephys.nwb: OK
+2026-12-13 06:39:45,980 [    INFO] [96/157] sub-251124-rat34/sub-251124-rat34_ses-Ephys-GC-251124-4-NMDA_icephys.nwb: OK
+2026-12-13 06:39:46,484 [    INFO] [97/157] sub-251124-rat34/sub-251124-rat34_ses-Ephys-GC-251124-1-KCl_icephys.nwb: OK
+2026-12-13 06:39:49,055 [    INFO] [98/157] sub-260825-rat20/sub-260825-rat20_ses-260825-TTX-7_ophys.nwb: OK
+2026-12-13 06:39:52,722 [    INFO] [99/157] sub-251124-rat34/sub-251124-rat34_ses-Ephys-GC-251124-3-KCl_icephys.nwb: OK
+2026-12-13 06:40:01,455 [    INFO] [100/157] sub-260825-rat20/sub-260825-rat20_ses-260825-TTX-5_ophys.nwb: OK
+2026-12-13 06:40:01,674 [    INFO] [101/157] sub-210614-rat13/sub-210614-rat13_ses-210614-NMDA-3.nwb: OK
+2026-12-13 06:40:02,150 [    INFO] [102/157] sub-260825-rat20/sub-260825-rat20_ses-260825-ACh-3_ophys.nwb: OK
+2026-12-13 06:40:02,401 [    INFO] [103/157] sub-260825-rat20/sub-260825-rat20_ses-260825-ACh-1_ophys.nwb: OK
+2026-12-13 06:40:05,120 [    INFO] [104/157] sub-260825-rat20/sub-260825-rat20_ses-260825-ACh-4_ophys.nwb: OK
+2026-12-13 06:40:09,182 [    INFO] [105/157] sub-210614-rat13/sub-210614-rat13_ses-210614-ON-Stim-ACh-2.nwb: OK
+2026-12-13 06:40:10,054 [    INFO] [106/157] sub-210614-rat13/sub-210614-rat13_ses-210614-ON-Stim-ACh-1.nwb: OK
+2026-12-13 06:40:10,118 [    INFO] [107/157] sub-210614-rat13/sub-210614-rat13_ses-210614-ON-Stim-2.nwb: OK
+2026-12-13 06:40:12,688 [    INFO] [108/157] sub-260825-rat20/sub-260825-rat20_ses-260825-TTX-6_ophys.nwb: OK
+2026-12-13 06:40:13,599 [    INFO] [109/157] sub-260825-rat20/sub-260825-rat20_ses-260825-TTX-8_ophys.nwb: OK
+2026-12-13 06:40:15,458 [    INFO] [110/157] sub-240513-rat14/sub-240513-rat14_ses-240513-NMDA-3_ophys.nwb: OK
+2026-12-13 06:40:16,324 [    INFO] [111/157] sub-210422-rat26/sub-210422-rat26_ses-210422-ON-Stim-ACh-2.nwb: OK
+2026-12-13 06:40:16,731 [    INFO] [112/157] sub-210422-rat26/sub-210422-rat26_ses-210422-ON-Stim-ACh-1.nwb: OK
+2026-12-13 06:40:25,513 [    INFO] [113/157] sub-260825-rat20/sub-260825-rat20_ses-260825-ACh-2_ophys.nwb: OK
+2026-12-13 06:40:32,148 [    INFO] [114/157] sub-251125-rat37/sub-251125-rat37_ses-Ephys-MC-251125-1-KCl_icephys.nwb: OK
+2026-12-13 06:40:37,339 [    INFO] [115/157] sub-251120-rat39/sub-251120-rat39_ses-251120-TTX-1_ophys.nwb: OK
+2026-12-13 06:40:37,418 [    INFO] [116/157] sub-251120-rat39/sub-251120-rat39_ses-251120-ACh-4_ophys.nwb: OK
+2026-12-13 06:40:39,705 [    INFO] [117/157] sub-251120-rat39/sub-251120-rat39_ses-251120-ACh-2_ophys.nwb: OK
+2026-12-13 06:40:40,207 [    INFO] [118/157] sub-251120-rat39/sub-251120-rat39_ses-Ephys-MC-251120-4-NMDA_icephys.nwb: OK
+2026-12-13 06:40:43,861 [    INFO] [119/157] sub-251120-rat39/sub-251120-rat39_ses-251120-ACh-5_ophys.nwb: OK
+2026-12-13 06:40:46,315 [    INFO] [120/157] sub-251120-rat39/sub-251120-rat39_ses-Ephys-MC-251120-2-NMDA_icephys.nwb: OK
+2026-12-13 06:40:49,030 [    INFO] [121/157] sub-251120-rat39/sub-251120-rat39_ses-Ephys-MC-251120-1-NMDA_icephys.nwb: OK
+2026-12-13 06:40:51,269 [    INFO] [122/157] sub-251120-rat39/sub-251120-rat39_ses-251120-ACh-3_ophys.nwb: OK
+2026-12-13 06:40:53,723 [    INFO] [123/157] sub-220504-rat24/sub-220504-rat24_ses-220504-ON-Stim-3_ophys.nwb: OK
+2026-12-13 06:40:58,648 [    INFO] [124/157] sub-220504-rat24/sub-220504-rat24_ses-220504-ON-Stim-4_ophys.nwb: OK
+2026-12-13 06:40:59,777 [    INFO] [125/157] sub-260119-rat46/sub-260119-rat46_ses-Ephys-spiking-VPC-260119-1_icephys.nwb: OK
+2026-12-13 06:40:59,885 [    INFO] [126/157] sub-220504-rat24/sub-220504-rat24_ses-220504-ON-Stim-1_ophys.nwb: OK
+2026-12-13 06:41:00,201 [    INFO] [127/157] sub-251202-rat36/sub-251202-rat36_ses-Ephys-MC-251202-1-KCl_icephys.nwb: OK
+2026-12-13 06:41:01,319 [    INFO] [128/157] sub-251202-rat36/sub-251202-rat36_ses-Ephys-MC-251202-2-KCl_icephys.nwb: OK
+2026-12-13 06:41:02,396 [    INFO] [129/157] sub-210409-rat25/sub-210409-rat25_ses-210409-ON-Stim-ACh-1.nwb: OK
+2026-12-13 06:41:04,551 [    INFO] [130/157] sub-210409-rat25/sub-210409-rat25_ses-210409-ON-Stim-ACh-2.nwb: OK
+2026-12-13 06:41:04,784 [    INFO] [131/157] sub-220504-rat24/sub-220504-rat24_ses-220504-ON-Stim-6_ophys.nwb: OK
+2026-12-13 06:41:05,004 [    INFO] [132/157] sub-240527-rat51/sub-240527-rat51_ses-Ephys-VPC-240527-1-NMDA_icephys.nwb: OK
+2026-12-13 06:41:21,891 [    INFO] [133/157] sub-251208-rat19/sub-251208-rat19_ses-251208-TTX-NMDA-4_ophys.nwb: OK
+2026-12-13 06:41:22,154 [    INFO] [134/157] sub-260508-rat33/sub-260508-rat33_ses-260508-DAPI-count-2-1_ophys.nwb: OK
+2026-12-13 06:41:22,575 [    INFO] [135/157] sub-220512-rat28/sub-220512-rat28_ses-220512-ON-Stim-ACh-3_ophys.nwb: OK
+2026-12-13 06:41:23,317 [    INFO] [136/157] sub-251208-rat19/sub-251208-rat19_ses-251208-TTX-NMDA-2_ophys.nwb: OK
+2026-12-13 06:41:26,391 [    INFO] [137/157] sub-251208-rat19/sub-251208-rat19_ses-251208-TTX-NMDA-1_ophys.nwb: OK
+2026-12-13 06:41:31,543 [    INFO] [138/157] sub-251208-rat19/sub-251208-rat19_ses-251208-TTX-NMDA-3_ophys.nwb: OK
+2026-12-13 06:41:37,525 [    INFO] [139/157] sub-251208-rat19/sub-251208-rat19_ses-251208-TTX-NMDA-5_ophys.nwb: OK
+2026-12-13 06:41:40,123 [    INFO] [140/157] sub-251208-rat19/sub-251208-rat19_ses-Ephys-MC-251208-1-KCl_icephys.nwb: OK
+2026-12-13 06:41:46,260 [    INFO] [141/157] sub-240918-rat54/sub-240918-rat54_ses-Ephys-VPC-240918-1-KCl_icephys.nwb: OK
+2026-12-13 06:41:47,805 [    INFO] [142/157] sub-240529-rat53/sub-240529-rat53_ses-Ephys-VPC-240529-1-NMDA_icephys.nwb: OK
+2026-12-13 06:41:54,049 [    INFO] [143/157] sub-240529-rat53/sub-240529-rat53_ses-Ephys-VPC-240529-2-NMDA_icephys.nwb: OK
+2026-12-13 06:41:58,789 [    INFO] [144/157] sub-241129-rat56/sub-241129-rat56_ses-Ephys-VPC-241129-2-KCl_icephys.nwb: OK
+2026-12-13 06:42:01,721 [    INFO] [145/157] sub-250207-rat42/sub-250207-rat42_ses-Ephys-spiking-VPC-250207-1_icephys.nwb: OK
+2026-12-13 06:42:03,027 [    INFO] [146/157] sub-210406-rat02/sub-210406-rat02_ses-210406-KCl-5.nwb: OK
+2026-12-13 06:42:05,949 [    INFO] [147/157] sub-251202-rat59/sub-251202-rat59_ses-Ephys-GC-251202-5-NMDA_icephys.nwb: OK
+2026-12-13 06:42:08,066 [    INFO] [148/157] sub-251202-rat59/sub-251202-rat59_ses-Ephys-GC-251202-6-KCl_icephys.nwb: OK
+2026-12-13 06:42:09,378 [    INFO] [149/157] sub-210406-rat02/sub-210406-rat02_ses-210406-KCl-1.nwb: OK
+2026-12-13 06:42:11,235 [    INFO] [150/157] sub-251202-rat59/sub-251202-rat59_ses-Ephys-GC-251202-2-KCl_icephys.nwb: OK
+2026-12-13 06:42:12,572 [    INFO] [151/157] sub-251202-rat59/sub-251202-rat59_ses-Ephys-GC-251202-4-KCl_icephys.nwb: OK
+2026-12-13 06:42:12,869 [    INFO] [152/157] sub-251202-rat59/sub-251202-rat59_ses-Ephys-GC-251202-3-NMDA_icephys.nwb: OK
+2026-12-13 06:42:16,784 [    INFO] [153/157] sub-251202-rat59/sub-251202-rat59_ses-Ephys-GC-251202-1-NMDA_icephys.nwb: OK
+2026-12-13 06:42:17,470 [    INFO] [154/157] sub-210406-rat02/sub-210406-rat02_ses-210406-Control-1.nwb: OK
+2026-12-13 06:42:17,552 [    INFO] [155/157] sub-210406-rat02/sub-210406-rat02_ses-210406-KCl-4.nwb: OK
+2026-12-13 06:42:18,371 [    INFO] [156/157] sub-210406-rat02/sub-210406-rat02_ses-210406-KCl-3.nwb: OK
+2026-12-13 06:42:18,472 [    INFO] [157/157] sub-210406-rat02/sub-210406-rat02_ses-210406-Control-2.nwb: OK
+2026-12-13 06:42:20,016 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 157
+By severity:
+  INFO: 157
+By validator:
+  dandi: 157
+By standard:
+  DANDI-LAYOUT: 157
+2026-12-13 06:42:20,017 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.34.41Z-3922.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-13 06:42:20,603 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.42.20Z-39658.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/002093/002093/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/002093/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T06:42:24+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 002093 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/002093 --output ./derivatives bash './code/run.sh' '.' '002093' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002093/draft/dandiset.yaml?versionId=95WOF884Wi.wdFONVJjPlgEuN3aacSuf'
+Log files location: ./logs/duct_
+Wall Clock Time: 469.142 sec
+Memory Peak Usage (RSS): 3.1 GB
+Memory Average Usage (RSS): 2.7 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 64.9 GB
+Memory Peak Percentage: 17.50%
+Memory Average Percentage: 15.31%
+CPU Peak Usage: 484.40%
+Average CPU Usage: 70.87%
+
